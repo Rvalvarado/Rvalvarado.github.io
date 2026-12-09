@@ -1,0 +1,38 @@
+/* Gaming and Anime Hub - Raymond Alvarado - December 9, 2026 */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #15121c;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+nav {
+  background-color: #302044;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+nav button {
+  background-color: #513775;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+nav button:hover { background-color: #7952aa; }
+nav button.active { background-color: #7040a8; }
+.page {
+  display: none;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  border: 1px solid #513775;
+  border-radius: 8px;
+  background-color: #21192d;
+}
+.page.active { display: block; }
+h1, h2 { color: #c7a4ff; }
+p { line-height: 1.6; }
