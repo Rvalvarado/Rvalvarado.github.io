@@ -1,0 +1,5 @@
+body { background: #111; color: white; font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+h1, h2 { color: #c49aff; }
+section { background: #211a2d; border: 1px solid #7950a8; padding: 20px; margin: 25px 0; border-radius: 10px; }
+img { max-width: 100%; height: auto; border-radius: 6px; }
+a { color: #d6baff; }
